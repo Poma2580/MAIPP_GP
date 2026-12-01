@@ -1,0 +1,10 @@
+{
+  "split": "eval",
+  "map_id": "map_000",
+  "num_sources": 5,
+  "seed": 20260418,
+  "field_path": "data/sim_field_data/static/eval/sources_5/map_000/field_final.npz",
+  "config_path": "data/sim_field_data/static/eval/sources_5/map_000/config.json",
+  "internal_seed": 20260418,
+  "generation_index": 5
+}

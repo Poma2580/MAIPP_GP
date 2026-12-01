@@ -1,0 +1,63 @@
+{
+  "Lx": 30.0,
+  "Ly": 30.0,
+  "Nx": 31,
+  "Ny": 31,
+  "theta": 0.1,
+  "vx": 0.0,
+  "vy": 0.0,
+  "mode": "static",
+  "seed": 20260453,
+  "num_sources": 5,
+  "sources": [
+    {
+      "xr": 14.6071,
+      "yr": 26.7174,
+      "sigma": 5.9709,
+      "amp": 4.7563
+    },
+    {
+      "xr": 3.8498,
+      "yr": 14.1814,
+      "sigma": 5.9541,
+      "amp": 3.0406
+    },
+    {
+      "xr": 13.1572,
+      "yr": 6.4362,
+      "sigma": 4.9003,
+      "amp": 3.4095
+    },
+    {
+      "xr": 8.9669,
+      "yr": 16.1724,
+      "sigma": 2.4559,
+      "amp": 4.2666
+    },
+    {
+      "xr": 15.6815,
+      "yr": 14.0265,
+      "sigma": 4.9507,
+      "amp": 5.4631
+    }
+  ],
+  "simulate": null,
+  "save": {
+    "dataset_root": "data/sim_field_data/static",
+    "split": "train",
+    "map_id": "map_000",
+    "save_dir": "data/sim_field_data/static/train/sources_5/map_000",
+    "field_path": "data/sim_field_data/static/train/sources_5/map_000/field_final.npz",
+    "time": 0.0
+  },
+  "dataset_meta": {
+    "internal_seed": 20260453,
+    "generation_index": 40
+  },
+  "gp_hyperparams": {
+    "mode": "exact",
+    "lengthscale": 1.9024585485458374,
+    "outputscale": 1.4490272998809814,
+    "noise": 1.2644668817520142
+  }
+}

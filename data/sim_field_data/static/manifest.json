@@ -1,0 +1,721 @@
+{
+  "dataset_root": "data/sim_field_data/static",
+  "global_seed": 20260413,
+  "splits": {
+    "train": [
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_000",
+        "internal_seed": 20260413,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_000/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_000/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_000/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_001",
+        "internal_seed": 20260414,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_001/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_001/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_001/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_002",
+        "internal_seed": 20260415,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_002/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_002/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_002/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_003",
+        "internal_seed": 20260416,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_003/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_003/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_003/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_004",
+        "internal_seed": 20260417,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_004/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_004/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_004/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_005",
+        "internal_seed": 20260418,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_005/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_005/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_005/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_006",
+        "internal_seed": 20260419,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_006/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_006/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_006/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_007",
+        "internal_seed": 20260420,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_007/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_007/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_007/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_008",
+        "internal_seed": 20260421,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_008/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_008/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_008/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_009",
+        "internal_seed": 20260422,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_009/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_009/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_009/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_010",
+        "internal_seed": 20260423,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_010/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_010/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_010/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_011",
+        "internal_seed": 20260424,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_011/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_011/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_011/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_012",
+        "internal_seed": 20260425,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_012/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_012/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_012/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_013",
+        "internal_seed": 20260426,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_013/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_013/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_013/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_014",
+        "internal_seed": 20260427,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_014/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_014/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_014/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_015",
+        "internal_seed": 20260428,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_015/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_015/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_015/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_016",
+        "internal_seed": 20260429,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_016/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_016/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_016/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_017",
+        "internal_seed": 20260430,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_017/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_017/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_017/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_018",
+        "internal_seed": 20260431,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_018/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_018/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_018/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_019",
+        "internal_seed": 20260432,
+        "field_path": "data/sim_field_data/static/train/sources_3/map_019/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_019/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_3/map_019/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_100",
+        "field_path": "data/sim_field_data/static/train/sources_3/map_100/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_100/config.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_101",
+        "field_path": "data/sim_field_data/static/train/sources_3/map_101/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_101/config.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 3,
+        "map_id": "map_102",
+        "field_path": "data/sim_field_data/static/train/sources_3/map_102/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_3/map_102/config.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_000",
+        "internal_seed": 20260433,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_000/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_000/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_000/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_001",
+        "internal_seed": 20260434,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_001/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_001/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_001/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_002",
+        "internal_seed": 20260435,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_002/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_002/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_002/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_003",
+        "internal_seed": 20260436,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_003/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_003/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_003/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_004",
+        "internal_seed": 20260437,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_004/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_004/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_004/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_005",
+        "internal_seed": 20260438,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_005/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_005/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_005/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_006",
+        "internal_seed": 20260439,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_006/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_006/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_006/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_007",
+        "internal_seed": 20260440,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_007/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_007/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_007/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_008",
+        "internal_seed": 20260441,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_008/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_008/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_008/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_009",
+        "internal_seed": 20260442,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_009/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_009/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_009/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_010",
+        "internal_seed": 20260443,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_010/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_010/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_010/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_011",
+        "internal_seed": 20260444,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_011/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_011/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_011/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_012",
+        "internal_seed": 20260445,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_012/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_012/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_012/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_013",
+        "internal_seed": 20260446,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_013/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_013/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_013/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_014",
+        "internal_seed": 20260447,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_014/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_014/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_014/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_015",
+        "internal_seed": 20260448,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_015/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_015/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_015/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_016",
+        "internal_seed": 20260449,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_016/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_016/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_016/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_017",
+        "internal_seed": 20260450,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_017/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_017/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_017/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_018",
+        "internal_seed": 20260451,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_018/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_018/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_018/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_019",
+        "internal_seed": 20260452,
+        "field_path": "data/sim_field_data/static/train/sources_4/map_019/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_019/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_4/map_019/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_100",
+        "field_path": "data/sim_field_data/static/train/sources_4/map_100/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_100/config.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_101",
+        "field_path": "data/sim_field_data/static/train/sources_4/map_101/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_101/config.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 4,
+        "map_id": "map_102",
+        "field_path": "data/sim_field_data/static/train/sources_4/map_102/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_4/map_102/config.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_000",
+        "internal_seed": 20260453,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_000/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_000/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_000/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_001",
+        "internal_seed": 20260454,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_001/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_001/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_001/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_002",
+        "internal_seed": 20260455,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_002/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_002/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_002/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_003",
+        "internal_seed": 20260456,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_003/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_003/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_003/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_004",
+        "internal_seed": 20260457,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_004/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_004/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_004/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_005",
+        "internal_seed": 20260458,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_005/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_005/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_005/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_006",
+        "internal_seed": 20260459,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_006/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_006/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_006/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_007",
+        "internal_seed": 20260460,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_007/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_007/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_007/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_008",
+        "internal_seed": 20260461,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_008/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_008/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_008/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_009",
+        "internal_seed": 20260462,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_009/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_009/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_009/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_010",
+        "internal_seed": 20260463,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_010/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_010/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_010/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_011",
+        "internal_seed": 20260464,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_011/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_011/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_011/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_012",
+        "internal_seed": 20260465,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_012/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_012/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_012/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_013",
+        "internal_seed": 20260466,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_013/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_013/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_013/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_014",
+        "internal_seed": 20260467,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_014/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_014/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_014/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_015",
+        "internal_seed": 20260468,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_015/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_015/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_015/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_016",
+        "internal_seed": 20260469,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_016/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_016/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_016/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_017",
+        "internal_seed": 20260470,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_017/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_017/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_017/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_018",
+        "internal_seed": 20260471,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_018/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_018/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_018/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_019",
+        "internal_seed": 20260472,
+        "field_path": "data/sim_field_data/static/train/sources_5/map_019/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_019/config.json",
+        "meta_path": "data/sim_field_data/static/train/sources_5/map_019/meta.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_100",
+        "field_path": "data/sim_field_data/static/train/sources_5/map_100/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_100/config.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_101",
+        "field_path": "data/sim_field_data/static/train/sources_5/map_101/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_101/config.json"
+      },
+      {
+        "split": "train",
+        "num_sources": 5,
+        "map_id": "map_102",
+        "field_path": "data/sim_field_data/static/train/sources_5/map_102/field_final.npz",
+        "config_path": "data/sim_field_data/static/train/sources_5/map_102/config.json"
+      }
+    ],
+    "eval": [
+      {
+        "split": "eval",
+        "num_sources": 3,
+        "map_id": "map_000",
+        "field_path": "data/sim_field_data/static/eval/sources_3/map_000/field_final.npz",
+        "config_path": "data/sim_field_data/static/eval/sources_3/map_000/config.json",
+        "meta_path": "data/sim_field_data/static/eval/sources_3/map_000/meta.json"
+      },
+      {
+        "split": "eval",
+        "num_sources": 4,
+        "map_id": "map_000",
+        "field_path": "data/sim_field_data/static/eval/sources_4/map_000/field_final.npz",
+        "config_path": "data/sim_field_data/static/eval/sources_4/map_000/config.json",
+        "meta_path": "data/sim_field_data/static/eval/sources_4/map_000/meta.json"
+      },
+      {
+        "split": "eval",
+        "num_sources": 4,
+        "map_id": "map_101",
+        "field_path": "data/sim_field_data/static/eval/sources_4/map_101/field_final.npz",
+        "config_path": "data/sim_field_data/static/eval/sources_4/map_101/config.json"
+      },
+      {
+        "split": "eval",
+        "num_sources": 5,
+        "map_id": "map_000",
+        "field_path": "data/sim_field_data/static/eval/sources_5/map_000/field_final.npz",
+        "config_path": "data/sim_field_data/static/eval/sources_5/map_000/config.json",
+        "meta_path": "data/sim_field_data/static/eval/sources_5/map_000/meta.json"
+      }
+    ],
+    "test": [
+      {
+        "split": "test",
+        "num_sources": 3,
+        "map_id": "map_000",
+        "field_path": "data/sim_field_data/static/test/sources_3/map_000/field_final.npz",
+        "config_path": "data/sim_field_data/static/test/sources_3/map_000/config.json",
+        "meta_path": "data/sim_field_data/static/test/sources_3/map_000/meta.json"
+      },
+      {
+        "split": "test",
+        "num_sources": 3,
+        "map_id": "map_103",
+        "field_path": "data/sim_field_data/static/test/sources_3/map_103/field_final.npz",
+        "config_path": "data/sim_field_data/static/test/sources_3/map_103/config.json"
+      },
+      {
+        "split": "test",
+        "num_sources": 4,
+        "map_id": "map_000",
+        "field_path": "data/sim_field_data/static/test/sources_4/map_000/field_final.npz",
+        "config_path": "data/sim_field_data/static/test/sources_4/map_000/config.json",
+        "meta_path": "data/sim_field_data/static/test/sources_4/map_000/meta.json"
+      },
+      {
+        "split": "test",
+        "num_sources": 4,
+        "map_id": "map_103",
+        "field_path": "data/sim_field_data/static/test/sources_4/map_103/field_final.npz",
+        "config_path": "data/sim_field_data/static/test/sources_4/map_103/config.json"
+      },
+      {
+        "split": "test",
+        "num_sources": 5,
+        "map_id": "map_000",
+        "field_path": "data/sim_field_data/static/test/sources_5/map_000/field_final.npz",
+        "config_path": "data/sim_field_data/static/test/sources_5/map_000/config.json",
+        "meta_path": "data/sim_field_data/static/test/sources_5/map_000/meta.json"
+      },
+      {
+        "split": "test",
+        "num_sources": 5,
+        "map_id": "map_103",
+        "field_path": "data/sim_field_data/static/test/sources_5/map_103/field_final.npz",
+        "config_path": "data/sim_field_data/static/test/sources_5/map_103/config.json"
+      }
+    ]
+  },
+  "settings": {
+    "Lx": 30.0,
+    "Ly": 30.0,
+    "Nx": 31,
+    "Ny": 31,
+    "theta": 0.1,
+    "vx": 0.0,
+    "vy": 0.0,
+    "mode": "static",
+    "amp_range": [
+      2.0,
+      6.0
+    ],
+    "sigma_range": [
+      2.0,
+      6.0
+    ],
+    "boundary_margin": 2.0,
+    "min_source_dist": 4.0,
+    "source_count_list": [
+      3,
+      4,
+      5
+    ],
+    "split_counts": {
+      "train": 20,
+      "eval": 0,
+      "test": 0
+    }
+  }
+}

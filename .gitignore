@@ -8,3 +8,10 @@ venv/
 Thumbs.db
 # Training data
 data_train_MPE/
+
+# Experiment output and local checkpoints
+/outputs/
+/logs/
+/pretrained/
+*.pth
+.pytest_cache/

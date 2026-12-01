@@ -1,0 +1,57 @@
+{
+  "Lx": 30.0,
+  "Ly": 30.0,
+  "Nx": 31,
+  "Ny": 31,
+  "theta": 0.1,
+  "vx": 0.0,
+  "vy": 0.0,
+  "mode": "static",
+  "seed": 2,
+  "num_sources": 5,
+  "sources": [
+    {
+      "xr": 16,
+      "yr": 7,
+      "sigma": 4,
+      "amp": 5.0
+    },
+    {
+      "xr": 10,
+      "yr": 27,
+      "sigma": 2.5,
+      "amp": 3.0
+    },
+    {
+      "xr": 4,
+      "yr": 18,
+      "sigma": 5,
+      "amp": 4.0
+    },
+    {
+      "xr": 22,
+      "yr": 20,
+      "sigma": 3,
+      "amp": 3.0
+    },
+    {
+      "xr": 5,
+      "yr": 5,
+      "sigma": 2,
+      "amp": 2.5
+    }
+  ],
+  "simulate": null,
+  "save": {
+    "t": 0.0,
+    "output_dir_root": "sim_field_data",
+    "save_dir": "sim_field_data\\static\\sources_5\\seed_2",
+    "field_path": "sim_field_data\\static\\sources_5\\seed_2\\field_final.npz"
+  },
+  "gp_hyperparams": {
+    "mode": "exact",
+    "lengthscale": 2.027738094329834,
+    "outputscale": 0.9054158926010132,
+    "noise": 0.3367980122566223
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "split": "train",
+  "map_id": "map_011",
+  "num_sources": 3,
+  "seed": 20260424,
+  "field_path": "data/sim_field_data/static/train/sources_3/map_011/field_final.npz",
+  "config_path": "data/sim_field_data/static/train/sources_3/map_011/config.json",
+  "internal_seed": 20260424,
+  "generation_index": 11
+}
